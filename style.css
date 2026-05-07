@@ -1,0 +1,268 @@
+body {
+    margin: 0;
+    background: url('images/background.jpg');
+background-size: cover;
+background-position: center;
+}
+body.about {
+    background: linear-gradient(to right, blue, rgb(246, 250, 14), 
+    range);
+}
+
+body.contact {
+    background: url('images/kartun.png');
+}
+
+/* NAVBAR */
+.navbar {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.5);
+}
+
+.navbar a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: yellow;
+}
+
+/* HOME */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* FOTO PROFIL */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+}
+
+/* ABOUT */
+.container {
+    padding: 50px;
+    text-align: center;
+}
+
+/* ANIMASI */
+.fade-in {
+    animation: fadeIn 2s;
+}
+
+.slide-in {
+    animation: slideIn 1.5s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideIn {
+    from {transform: translateX(-100px); opacity: 0;}
+    to {transform: translateX(0); opacity: 1;}
+}
+/* BACKGROUND */
+body.about {
+    background: linear-gradient(135deg, #8600fa, #fffb07);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* WRAPPER */
+.about-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+/* KARTUN */
+.kartun {
+    width: 200px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 600px;
+    text-align: center;
+}
+
+/* FONT METAL */
+h1, h2 {
+    font-family: 'Metal Mania', cursive;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* TEXT NORMAL */
+p, td {
+    font-family: Arial, sans-serif;
+}
+
+/* TABLE */
+.profil-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+}
+
+.profil-table th, .profil-table td {
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.profil-table th {
+    background: rgba(0,0,0,0.4);
+}
+
+.profil-table tr:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* ANIMASI */
+.fade-in {
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+/* CONTACT BACKGROUND */
+body.contact {
+    background: linear-gradient(135deg, #000000, #434343);
+    color: white;
+
+    /* FULL METAL */
+    font-family: 'Metal Mania', cursive;
+}
+
+/* CONTAINER */
+.contact-container {
+    text-align: center;
+    padding: 60px;
+}
+
+/* BOX */
+.contact-box {
+    margin-top: 30px;
+    padding: 30px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    display: inline-block;
+    backdrop-filter: blur(8px);
+}
+
+/* BIAR TETAP TERBACA */
+.contact-box p {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+/* JUDUL */
+.contact-container h1 {
+    font-size: 40px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* ANIMASI */
+.fade-in {
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+/* KOTAK PELANGI */
+.rainbow-box {
+    width: 180px;
+    height: 180px;
+
+    margin: 30px auto;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        45deg,
+        red,
+        orange,
+        yellow,
+        green,
+        cyan,
+        blue,
+        violet,
+        red
+    );
+
+    background-size: 400% 400%;
+
+    animation:
+        rainbowMove 6s linear infinite,
+        rotateBox 8s linear infinite;
+
+    box-shadow: 0 0 25px rgba(255,255,255,0.5);
+}
+
+/* WARNA BERGERAK */
+@keyframes rainbowMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* MEMUTAR */
+@keyframes rotateBox {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
